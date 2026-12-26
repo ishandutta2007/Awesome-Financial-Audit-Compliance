@@ -23,6 +23,7 @@ This repository tracks leading **SaaS/commercial platforms** and **open-source p
 - [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
 - [💻 Open-Source GitHub Projects](#-open-source-github-projects)
 - [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 - [🤝 How to Contribute](#-how-to-contribute)
 - [⚖️ Disclaimer](#️-disclaimer)
 
@@ -149,6 +150,18 @@ The broader compliance software market is valued at approximately **$39.3B–$40
 ## 📈 Star History
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Financial-Audit-Compliance&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Financial-Audit-Compliance&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for visiting **Awesome Financial Audit & Compliance**! 🙏
+
+If you found this curated list helpful for your financial audit, SOX/SOC 2 compliance, or immutable ledger architecture:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute improvements
+- 📢 **Share** it with your team, auditors, and FinTech network
+- ☕ **Buy me a coffee / Sponsor**: [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ---
 
